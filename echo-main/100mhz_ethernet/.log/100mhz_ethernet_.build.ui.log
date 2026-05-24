@@ -1,0 +1,938 @@
+2026-05-24T16:02:03.854641600255-16:02:03 **** Build of project 100mhz_ethernet ****
+000-buildplatform.bat 58021 100mhz_ethernet  
+000-XSDB Server Channel: tcfchan#10
+000-Building the zynq_fsbl application.
+000-make: Entering directory 'C:/Users/Saad/Desktop/echoes/echo-main/100mhz_ethernet/zynq_fsbl/zynq_fsbl_bsp'
+000-
+000-make --no-print-directory seq_libs
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/axivdma_v6_10/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/axivdma_v6_10/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
+000-s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
+000-startfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none
+000--eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=h
+000-ard -nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_11/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_11/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-e
+000-abi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=har
+000-d -nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/ddrps_v1_2/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/ddrps_v1_2/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/devcfg_v3_7/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/devcfg_v3_7/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/dmaps_v2_8/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/dmaps_v2_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/emacps_v3_15/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/emacps_v3_15/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+000-" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+000-tartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/gpio_v4_8/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/gpio_v4_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+000-ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+000-tfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/scugic_v4_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/scugic_v4_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/scutimer_v2_3/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/scutimer_v2_3/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
+000-s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
+000-startfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/scuwdt_v2_4/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/scuwdt_v2_4/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/sdps_v3_13/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/sdps_v3_13/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/standalone_v7_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/standalone_v7_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+000--as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+000-nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/uartps_v3_11/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/uartps_v3_11/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+000-" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+000-tartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/usbps_v2_7/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/usbps_v2_7/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/vtc_v8_4/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/vtc_v8_4/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+000-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+000-files -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/xadcps_v2_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/xadcps_v2_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/xilffs_v4_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/xilffs_v4_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/xilrsa_v1_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/xilrsa_v1_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make libs in ps7_cortexa9_0/libsrc/xilrsa_v1_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/xilrsa_v1_6/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+000-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+000-files -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-'Finished building libraries sequentially.'
+000-
+000-make -j 10 --no-print-directory par_libs
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/axivdma_v6_10/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/axivdma_v6_10/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
+000-s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
+000-startfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none
+000--eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=h
+000-ard -nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_11/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_11/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-e
+000-abi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=har
+000-d -nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/ddrps_v1_2/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/ddrps_v1_2/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/devcfg_v3_7/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/devcfg_v3_7/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/dmaps_v2_8/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/dmaps_v2_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/emacps_v3_15/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/emacps_v3_15/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+000-" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+000-tartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/gpio_v4_8/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/gpio_v4_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+000-ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+000-tfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/scugic_v4_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/scugic_v4_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/scutimer_v2_3/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/scutimer_v2_3/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
+000-s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
+000-startfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/scuwdt_v2_4/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/scuwdt_v2_4/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/sdps_v3_13/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/sdps_v3_13/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/standalone_v7_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/standalone_v7_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+000--as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+000-nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/uartps_v3_11/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/uartps_v3_11/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+000-" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+000-tartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/usbps_v2_7/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/usbps_v2_7/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/vtc_v8_4/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/vtc_v8_4/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+000-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+000-files -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/xadcps_v2_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/xadcps_v2_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/xilffs_v4_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/xilffs_v4_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/xilrsa_v1_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/xilrsa_v1_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make libs in ps7_cortexa9_0/libsrc/axivdma_v6_10/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/axivdma_v6_10/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make libs in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-ea
+000-bi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard
+000- -nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make libs in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_11/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_11/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+000--as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+000-nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make libs in ps7_cortexa9_0/libsrc/ddrps_v1_2/src"
+000-
+000/100mhz_ethernet59-1-1fatal error: opening dependency file ../../../lib/xaxivdma_g.d: No such file or directory2-xaxivdma_g.c:59:1: fatal error: opening dependency file ../../../lib/xaxivdma_g.d: No such file or directory
+000-   59 | };
+000-      | ^
+000-make -C ps7_cortexa9_0/libsrc/ddrps_v1_2/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
+000-compilation terminated.
+000-CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
+000-iles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:29: ../../../lib/xaxivdma_g.o] Error 12-make[2]: *** [Makefile:29: ../../../lib/xaxivdma_g.o] Error 1
+000/100mhz_ethernet0-1-1make[2]: *** Waiting for unfinished jobs....2-make[2]: *** Waiting for unfinished jobs....
+000-"Running Make libs in ps7_cortexa9_0/libsrc/devcfg_v3_7/src"
+000-
+000/100mhz_ethernet68-1-1fatal error: opening dependency file ../../../lib/xaxivdma_sinit.d: No such file or directory2-xaxivdma_sinit.c:68:1: fatal error: opening dependency file ../../../lib/xaxivdma_sinit.d: No such file or directory
+000-   68 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:29: ../../../lib/xaxivdma_sinit.o] Error 12-make[2]: *** [Makefile:29: ../../../lib/xaxivdma_sinit.o] Error 1
+000/100mhz_ethernet107-1-1fatal error: opening dependency file ../../../lib/xaxivdma_selftest.d: No such file or directory2-xaxivdma_selftest.c:107:1: fatal error: opening dependency file ../../../lib/xaxivdma_selftest.d: No such file or directory
+000-  107 | }
+000-      | ^
+000-"Running Make libs in ps7_cortexa9_0/libsrc/dmaps_v2_8/src"
+000-
+000-compilation terminated.
+000/100mhz_ethernet162-1-1fatal error: opening dependency file ../../../lib/xcoresightpsdcc.d: No such file or directory2-xcoresightpsdcc.c:162:1: fatal error: opening dependency file ../../../lib/xcoresightpsdcc.d: No such file or directory
+000-  162 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:29: ../../../lib/xaxivdma_selftest.o] Error 12-make[2]: *** [Makefile:29: ../../../lib/xaxivdma_selftest.o] Error 1
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:29: ../../../lib/xcoresightpsdcc.o] Error 12-make[2]: *** [Makefile:29: ../../../lib/xcoresightpsdcc.o] Error 1
+000-make -C ps7_cortexa9_0/libsrc/devcfg_v3_7/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+000-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+000-files -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000/100mhz_ethernet0-1-1make[1]: *** [Makefile:46: ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src/make.libs] Error 22-make[1]: *** [Makefile:46: ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src/make.libs] Error 2
+000/100mhz_ethernet0-1-1make[1]: *** Waiting for unfinished jobs....2-make[1]: *** Waiting for unfinished jobs....
+000-make -C ps7_cortexa9_0/libsrc/dmaps_v2_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
+000-CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
+000-iles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make libs in ps7_cortexa9_0/libsrc/emacps_v3_15/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/emacps_v3_15/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+000-ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+000-tfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000/100mhz_ethernet384-1-1fatal error: opening dependency file ../../../lib/xaxivdma_intr.d: No such file or directory2-xaxivdma_intr.c:384:1: fatal error: opening dependency file ../../../lib/xaxivdma_intr.d: No such file or directory
+000-  384 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:29: ../../../lib/xaxivdma_intr.o] Error 12-make[2]: *** [Makefile:29: ../../../lib/xaxivdma_intr.o] Error 1
+000/100mhz_ethernet1374-1-1fatal error: opening dependency file ../../../lib/xaxivdma.d: No such file or directory2-xaxivdma.c:1374:1: fatal error: opening dependency file ../../../lib/xaxivdma.d: No such file or directory
+000- 1374 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet1510-1-1fatal error: opening dependency file ../../../lib/xaxivdma_channel.d: No such file or directory2-xaxivdma_channel.c:1510:1: fatal error: opening dependency file ../../../lib/xaxivdma_channel.d: No such file or directory
+000- 1510 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet67-1-1fatal error: opening dependency file ../../../lib/xdevcfg_sinit.d: No such file or directory2-xdevcfg_sinit.c:67:1: fatal error: opening dependency file ../../../lib/xdevcfg_sinit.d: No such file or directory
+000-   67 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet36-1-1fatal error: opening dependency file ../../../lib/xemacps_g.d: No such file or directory2-xemacps_g.c:36:1: fatal error: opening dependency file ../../../lib/xemacps_g.d: No such file or directory
+000-   36 | };
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:29: ../../../lib/xaxivdma.o] Error 12-make[2]: *** [Makefile:29: ../../../lib/xaxivdma.o] Error 1
+000/100mhz_ethernet83-1-1fatal error: opening dependency file ../../../lib/xdmaps_selftest.d: No such file or directory2-xdmaps_selftest.c:83:1: fatal error: opening dependency file ../../../lib/xdmaps_selftest.d: No such file or directory
+000-   83 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet87-1-1fatal error: opening dependency file ../../../lib/xdevcfg_selftest.d: No such file or directory2-xdevcfg_selftest.c:87:1: fatal error: opening dependency file ../../../lib/xdevcfg_selftest.d: No such file or directory
+000-   87 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:29: ../../../lib/xaxivdma_channel.o] Error 12-make[2]: *** [Makefile:29: ../../../lib/xaxivdma_channel.o] Error 1
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:27: ../../../lib/xdevcfg_sinit.o] Error 12-make[2]: *** [Makefile:27: ../../../lib/xdevcfg_sinit.o] Error 1
+000/100mhz_ethernet0-1-1make[2]: *** Waiting for unfinished jobs....2-make[2]: *** Waiting for unfinished jobs....
+000/100mhz_ethernet86-1-1fatal error: opening dependency file ../../../lib/xdevcfg_hw.d: No such file or directory2-xdevcfg_hw.c:86:1: fatal error: opening dependency file ../../../lib/xdevcfg_hw.d: No such file or directory
+000-   86 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[1]: *** [Makefile:46: ps7_cortexa9_0/libsrc/axivdma_v6_10/src/make.libs] Error 22-make[1]: *** [Makefile:46: ps7_cortexa9_0/libsrc/axivdma_v6_10/src/make.libs] Error 2
+000/100mhz_ethernet77-1-1fatal error: opening dependency file ../../../lib/xdmaps_sinit.d: No such file or directory2-xdmaps_sinit.c:77:1: fatal error: opening dependency file ../../../lib/xdmaps_sinit.d: No such file or directory
+000-   77 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:31: ../../../lib/xemacps_g.o] Error 12-make[2]: *** [Makefile:31: ../../../lib/xemacps_g.o] Error 1
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:31: ../../../lib/xdmaps_selftest.o] Error 12-make[2]: *** [Makefile:31: ../../../lib/xdmaps_selftest.o] Error 1
+000/100mhz_ethernet0-1-1make[2]: *** Waiting for unfinished jobs....2-make[2]: *** Waiting for unfinished jobs....
+000/100mhz_ethernet0-1-1make[2]: *** Waiting for unfinished jobs....2-make[2]: *** Waiting for unfinished jobs....
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:27: ../../../lib/xdevcfg_selftest.o] Error 12-make[2]: *** [Makefile:27: ../../../lib/xdevcfg_selftest.o] Error 1
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:27: ../../../lib/xdevcfg_hw.o] Error 12-make[2]: *** [Makefile:27: ../../../lib/xdevcfg_hw.o] Error 1
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:31: ../../../lib/xdmaps_sinit.o] Error 12-make[2]: *** [Makefile:31: ../../../lib/xdmaps_sinit.o] Error 1
+000/100mhz_ethernet33-1-1fatal error: opening dependency file ../../../lib/xdmaps_g.d: No such file or directory2-xdmaps_g.c:33:1: fatal error: opening dependency file ../../../lib/xdmaps_g.d: No such file or directory
+000-   33 | };
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:31: ../../../lib/xdmaps_g.o] Error 12-make[2]: *** [Makefile:31: ../../../lib/xdmaps_g.o] Error 1
+000/100mhz_ethernet918-1-1fatal error: opening dependency file ../../../lib/xdevcfg.d: No such file or directory2-xdevcfg.c:918:1: fatal error: opening dependency file ../../../lib/xdevcfg.d: No such file or directory
+000-  918 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet86-1-1fatal error: opening dependency file ../../../lib/xdmaps_hw.d: No such file or directory2-xdmaps_hw.c:86:1: fatal error: opening dependency file ../../../lib/xdmaps_hw.d: No such file or directory
+000-   86 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:31: ../../../lib/xdmaps_hw.o] Error 12-make[2]: *** [Makefile:31: ../../../lib/xdmaps_hw.o] Error 1
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:27: ../../../lib/xdevcfg.o] Error 12-make[2]: *** [Makefile:27: ../../../lib/xdevcfg.o] Error 1
+000/100mhz_ethernet0-1-1make[1]: *** [Makefile:46: ps7_cortexa9_0/libsrc/devcfg_v3_7/src/make.libs] Error 22-make[1]: *** [Makefile:46: ps7_cortexa9_0/libsrc/devcfg_v3_7/src/make.libs] Error 2
+000/100mhz_ethernet486-1-1fatal error: opening dependency file ../../../lib/xemacps.d: No such file or directory2-xemacps.c:486:1: fatal error: opening dependency file ../../../lib/xemacps.d: No such file or directory
+000-  486 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:31: ../../../lib/xemacps.o] Error 12-make[2]: *** [Makefile:31: ../../../lib/xemacps.o] Error 1
+000/100mhz_ethernet0-1-1make[1]: *** [Makefile:46: ps7_cortexa9_0/libsrc/emacps_v3_15/src/make.libs] Error 22-make[1]: *** [Makefile:46: ps7_cortexa9_0/libsrc/emacps_v3_15/src/make.libs] Error 2
+000/100mhz_ethernet1958-1-1fatal error: opening dependency file ../../../lib/xdmaps.d: No such file or directory2-xdmaps.c:1958:1: fatal error: opening dependency file ../../../lib/xdmaps.d: No such file or directory
+000- 1958 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:31: ../../../lib/xdmaps.o] Error 12-make[2]: *** [Makefile:31: ../../../lib/xdmaps.o] Error 1
+000/100mhz_ethernet0-1-1make[1]: *** [Makefile:46: ps7_cortexa9_0/libsrc/dmaps_v2_8/src/make.libs] Error 22-make[1]: *** [Makefile:46: ps7_cortexa9_0/libsrc/dmaps_v2_8/src/make.libs] Error 2
+000/100mhz_ethernet0-1-1make: *** [Makefile:19: all] Error 22-make: *** [Makefile:19: all] Error 2
+000-make: Leaving directory 'C:/Users/Saad/Desktop/echoes/echo-main/100mhz_ethernet/zynq_fsbl/zynq_fsbl_bsp'
+000-
+000-make -C zynq_fsbl_bsp
+000-
+000-make[1]: Entering directory 'C:/Users/Saad/Desktop/echoes/echo-main/100mhz_ethernet/zynq_fsbl/zynq_fsbl_bsp'
+000-
+000-make --no-print-directory seq_libs
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/axivdma_v6_10/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/axivdma_v6_10/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
+000-s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
+000-startfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none
+000--eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=h
+000-ard -nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_11/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_11/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-e
+000-abi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=har
+000-d -nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/ddrps_v1_2/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/ddrps_v1_2/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/devcfg_v3_7/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/devcfg_v3_7/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/dmaps_v2_8/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/dmaps_v2_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/emacps_v3_15/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/emacps_v3_15/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+000-" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+000-tartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/gpio_v4_8/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/gpio_v4_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+000-ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+000-tfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/scugic_v4_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/scugic_v4_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/scutimer_v2_3/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/scutimer_v2_3/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
+000-s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
+000-startfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/scuwdt_v2_4/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/scuwdt_v2_4/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/sdps_v3_13/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/sdps_v3_13/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/standalone_v7_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/standalone_v7_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+000--as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+000-nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/uartps_v3_11/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/uartps_v3_11/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+000-" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+000-tartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/usbps_v2_7/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/usbps_v2_7/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/vtc_v8_4/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/vtc_v8_4/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+000-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+000-files -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/xadcps_v2_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/xadcps_v2_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/xilffs_v4_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/xilffs_v4_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/xilrsa_v1_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/xilrsa_v1_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make libs in ps7_cortexa9_0/libsrc/xilrsa_v1_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/xilrsa_v1_6/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+000-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+000-files -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-'Finished building libraries sequentially.'
+000-
+000-make -j 10 --no-print-directory par_libs
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/axivdma_v6_10/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/axivdma_v6_10/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
+000-s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
+000-startfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none
+000--eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=h
+000-ard -nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_11/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_11/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-e
+000-abi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=har
+000-d -nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/ddrps_v1_2/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/ddrps_v1_2/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/devcfg_v3_7/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/devcfg_v3_7/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/dmaps_v2_8/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/dmaps_v2_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/emacps_v3_15/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/emacps_v3_15/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+000-" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+000-tartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/gpio_v4_8/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/gpio_v4_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+000-ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+000-tfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/scugic_v4_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/scugic_v4_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/scutimer_v2_3/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/scutimer_v2_3/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
+000-s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
+000-startfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/scuwdt_v2_4/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/scuwdt_v2_4/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/sdps_v3_13/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/sdps_v3_13/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/standalone_v7_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/standalone_v7_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+000--as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+000-nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/uartps_v3_11/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/uartps_v3_11/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+000-" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+000-tartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/usbps_v2_7/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/usbps_v2_7/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/vtc_v8_4/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/vtc_v8_4/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+000-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+000-files -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/xadcps_v2_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/xadcps_v2_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/xilffs_v4_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/xilffs_v4_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/xilrsa_v1_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/xilrsa_v1_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make libs in ps7_cortexa9_0/libsrc/axivdma_v6_10/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/axivdma_v6_10/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make libs in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-ea
+000-bi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard
+000- -nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make libs in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_11/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_11/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+000--as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+000-nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make libs in ps7_cortexa9_0/libsrc/ddrps_v1_2/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/ddrps_v1_2/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
+000-CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
+000-iles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000/100mhz_ethernet59-1-1fatal error: opening dependency file ../../../lib/xaxivdma_g.d: No such file or directory2-xaxivdma_g.c:59:1: fatal error: opening dependency file ../../../lib/xaxivdma_g.d: No such file or directory
+000-   59 | };
+000-      | ^
+000-compilation terminated.
+000-"Running Make libs in ps7_cortexa9_0/libsrc/devcfg_v3_7/src"
+000-
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:29: ../../../lib/xaxivdma_g.o] Error 12-make[3]: *** [Makefile:29: ../../../lib/xaxivdma_g.o] Error 1
+000/100mhz_ethernet0-1-1make[3]: *** Waiting for unfinished jobs....2-make[3]: *** Waiting for unfinished jobs....
+000-make -C ps7_cortexa9_0/libsrc/devcfg_v3_7/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+000-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+000-files -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000/100mhz_ethernet68-1-1fatal error: opening dependency file ../../../lib/xaxivdma_sinit.d: No such file or directory2-xaxivdma_sinit.c:68:1: fatal error: opening dependency file ../../../lib/xaxivdma_sinit.d: No such file or directory
+000-   68 | }
+000-      | ^
+000-compilation terminated.
+000-"Running Make libs in ps7_cortexa9_0/libsrc/dmaps_v2_8/src"
+000-
+000/100mhz_ethernet162-1-1fatal error: opening dependency file ../../../lib/xcoresightpsdcc.d: No such file or directory2-xcoresightpsdcc.c:162:1: fatal error: opening dependency file ../../../lib/xcoresightpsdcc.d: No such file or directory
+000-  162 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet107-1-1fatal error: opening dependency file ../../../lib/xaxivdma_selftest.d: No such file or directory2-xaxivdma_selftest.c:107:1: fatal error: opening dependency file ../../../lib/xaxivdma_selftest.d: No such file or directory
+000-  107 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:29: ../../../lib/xaxivdma_sinit.o] Error 12-make[3]: *** [Makefile:29: ../../../lib/xaxivdma_sinit.o] Error 1
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:29: ../../../lib/xcoresightpsdcc.o] Error 12-make[3]: *** [Makefile:29: ../../../lib/xcoresightpsdcc.o] Error 1
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:29: ../../../lib/xaxivdma_selftest.o] Error 12-make[3]: *** [Makefile:29: ../../../lib/xaxivdma_selftest.o] Error 1
+000-make -C ps7_cortexa9_0/libsrc/dmaps_v2_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
+000-CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
+000-iles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:46: ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src/make.libs] Error 22-make[2]: *** [Makefile:46: ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src/make.libs] Error 2
+000/100mhz_ethernet0-1-1make[2]: *** Waiting for unfinished jobs....2-make[2]: *** Waiting for unfinished jobs....
+000-"Running Make libs in ps7_cortexa9_0/libsrc/emacps_v3_15/src"
+000-
+000/100mhz_ethernet384-1-1fatal error: opening dependency file ../../../lib/xaxivdma_intr.d: No such file or directory2-xaxivdma_intr.c:384:1: fatal error: opening dependency file ../../../lib/xaxivdma_intr.d: No such file or directory
+000-  384 | }
+000-      | ^
+000-compilation terminated.
+000-make -C ps7_cortexa9_0/libsrc/emacps_v3_15/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+000-ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+000-tfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:29: ../../../lib/xaxivdma_intr.o] Error 12-make[3]: *** [Makefile:29: ../../../lib/xaxivdma_intr.o] Error 1
+000/100mhz_ethernet67-1-1fatal error: opening dependency file ../../../lib/xdevcfg_sinit.d: No such file or directory2-xdevcfg_sinit.c:67:1: fatal error: opening dependency file ../../../lib/xdevcfg_sinit.d: No such file or directory
+000-   67 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet1374-1-1fatal error: opening dependency file ../../../lib/xaxivdma.d: No such file or directory2-xaxivdma.c:1374:1: fatal error: opening dependency file ../../../lib/xaxivdma.d: No such file or directory
+000- 1374 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:27: ../../../lib/xdevcfg_sinit.o] Error 12-make[3]: *** [Makefile:27: ../../../lib/xdevcfg_sinit.o] Error 1
+000/100mhz_ethernet0-1-1make[3]: *** Waiting for unfinished jobs....2-make[3]: *** Waiting for unfinished jobs....
+000/100mhz_ethernet87-1-1fatal error: opening dependency file ../../../lib/xdevcfg_selftest.d: No such file or directory2-xdevcfg_selftest.c:87:1: fatal error: opening dependency file ../../../lib/xdevcfg_selftest.d: No such file or directory
+000-   87 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet1510-1-1fatal error: opening dependency file ../../../lib/xaxivdma_channel.d: No such file or directory2-xaxivdma_channel.c:1510:1: fatal error: opening dependency file ../../../lib/xaxivdma_channel.d: No such file or directory
+000- 1510 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet77-1-1fatal error: opening dependency file ../../../lib/xdmaps_sinit.d: No such file or directory2-xdmaps_sinit.c:77:1: fatal error: opening dependency file ../../../lib/xdmaps_sinit.d: No such file or directory
+000-   77 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet86-1-1fatal error: opening dependency file ../../../lib/xdevcfg_hw.d: No such file or directory2-xdevcfg_hw.c:86:1: fatal error: opening dependency file ../../../lib/xdevcfg_hw.d: No such file or directory
+000-   86 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:29: ../../../lib/xaxivdma.o] Error 12-make[3]: *** [Makefile:29: ../../../lib/xaxivdma.o] Error 1
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:27: ../../../lib/xdevcfg_selftest.o] Error 12-make[3]: *** [Makefile:27: ../../../lib/xdevcfg_selftest.o] Error 1
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:31: ../../../lib/xdmaps_sinit.o] Error 12-make[3]: *** [Makefile:31: ../../../lib/xdmaps_sinit.o] Error 1
+000/100mhz_ethernet0-1-1make[3]: *** Waiting for unfinished jobs....2-make[3]: *** Waiting for unfinished jobs....
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:29: ../../../lib/xaxivdma_channel.o] Error 12-make[3]: *** [Makefile:29: ../../../lib/xaxivdma_channel.o] Error 1
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:27: ../../../lib/xdevcfg_hw.o] Error 12-make[3]: *** [Makefile:27: ../../../lib/xdevcfg_hw.o] Error 1
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:46: ps7_cortexa9_0/libsrc/axivdma_v6_10/src/make.libs] Error 22-make[2]: *** [Makefile:46: ps7_cortexa9_0/libsrc/axivdma_v6_10/src/make.libs] Error 2
+000/100mhz_ethernet283-1-1fatal error: opening dependency file ../../../lib/xdevcfg_intr.d: No such file or directory2-xdevcfg_intr.c:283:1: fatal error: opening dependency file ../../../lib/xdevcfg_intr.d: No such file or directory
+000-  283 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet36-1-1fatal error: opening dependency file ../../../lib/xemacps_g.d: No such file or directory2-xemacps_g.c:36:1: fatal error: opening dependency file ../../../lib/xemacps_g.d: No such file or directory
+000-   36 | };
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:31: ../../../lib/xemacps_g.o] Error 12-make[3]: *** [Makefile:31: ../../../lib/xemacps_g.o] Error 1
+000/100mhz_ethernet0-1-1make[3]: *** Waiting for unfinished jobs....2-make[3]: *** Waiting for unfinished jobs....
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:27: ../../../lib/xdevcfg_intr.o] Error 12-make[3]: *** [Makefile:27: ../../../lib/xdevcfg_intr.o] Error 1
+000/100mhz_ethernet918-1-1fatal error: opening dependency file ../../../lib/xdevcfg.d: No such file or directory2-xdevcfg.c:918:1: fatal error: opening dependency file ../../../lib/xdevcfg.d: No such file or directory
+000-  918 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:27: ../../../lib/xdevcfg.o] Error 12-make[3]: *** [Makefile:27: ../../../lib/xdevcfg.o] Error 1
+000/100mhz_ethernet83-1-1fatal error: opening dependency file ../../../lib/xdmaps_selftest.d: No such file or directory2-xdmaps_selftest.c:83:1: fatal error: opening dependency file ../../../lib/xdmaps_selftest.d: No such file or directory
+000-   83 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:46: ps7_cortexa9_0/libsrc/devcfg_v3_7/src/make.libs] Error 22-make[2]: *** [Makefile:46: ps7_cortexa9_0/libsrc/devcfg_v3_7/src/make.libs] Error 2
+000/100mhz_ethernet33-1-1fatal error: opening dependency file ../../../lib/xdmaps_g.d: No such file or directory2-xdmaps_g.c:33:1: fatal error: opening dependency file ../../../lib/xdmaps_g.d: No such file or directory
+000-   33 | };
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:31: ../../../lib/xdmaps_selftest.o] Error 12-make[3]: *** [Makefile:31: ../../../lib/xdmaps_selftest.o] Error 1
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:31: ../../../lib/xdmaps_g.o] Error 12-make[3]: *** [Makefile:31: ../../../lib/xdmaps_g.o] Error 1
+000/100mhz_ethernet70-1-1fatal error: opening dependency file ../../../lib/xemacps_sinit.d: No such file or directory2-xemacps_sinit.c:70:1: fatal error: opening dependency file ../../../lib/xemacps_sinit.d: No such file or directory
+000-   70 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:31: ../../../lib/xemacps_sinit.o] Error 12-make[3]: *** [Makefile:31: ../../../lib/xemacps_sinit.o] Error 1
+000/100mhz_ethernet241-1-1fatal error: opening dependency file ../../../lib/xemacps_intr.d: No such file or directory2-xemacps_intr.c:241:1: fatal error: opening dependency file ../../../lib/xemacps_intr.d: No such file or directory
+000-  241 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:31: ../../../lib/xemacps_intr.o] Error 12-make[3]: *** [Makefile:31: ../../../lib/xemacps_intr.o] Error 1
+000/100mhz_ethernet486-1-1fatal error: opening dependency file ../../../lib/xemacps.d: No such file or directory2-xemacps.c:486:1: fatal error: opening dependency file ../../../lib/xemacps.d: No such file or directory
+000-  486 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:31: ../../../lib/xemacps.o] Error 12-make[3]: *** [Makefile:31: ../../../lib/xemacps.o] Error 1
+000/100mhz_ethernet1958-1-1fatal error: opening dependency file ../../../lib/xdmaps.d: No such file or directory2-xdmaps.c:1958:1: fatal error: opening dependency file ../../../lib/xdmaps.d: No such file or directory
+000- 1958 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:31: ../../../lib/xdmaps.o] Error 12-make[3]: *** [Makefile:31: ../../../lib/xdmaps.o] Error 1
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:46: ps7_cortexa9_0/libsrc/dmaps_v2_8/src/make.libs] Error 22-make[2]: *** [Makefile:46: ps7_cortexa9_0/libsrc/dmaps_v2_8/src/make.libs] Error 2
+000/100mhz_ethernet1132-1-1fatal error: opening dependency file ../../../lib/xemacps_control.d: No such file or directory2-xemacps_control.c:1132:1: fatal error: opening dependency file ../../../lib/xemacps_control.d: No such file or directory
+000- 1132 | }
+000-      | ^
+000-compilation terminated.
+000/100mhz_ethernet0-1-1make[3]: *** [Makefile:31: ../../../lib/xemacps_control.o] Error 12-make[3]: *** [Makefile:31: ../../../lib/xemacps_control.o] Error 1
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:46: ps7_cortexa9_0/libsrc/emacps_v3_15/src/make.libs] Error 22-make[2]: *** [Makefile:46: ps7_cortexa9_0/libsrc/emacps_v3_15/src/make.libs] Error 2
+000/100mhz_ethernet0-1-1make[1]: *** [Makefile:19: all] Error 22-make[1]: *** [Makefile:19: all] Error 2
+000-make[1]: Leaving directory 'C:/Users/Saad/Desktop/echoes/echo-main/100mhz_ethernet/zynq_fsbl/zynq_fsbl_bsp'
+000-
+000/100mhz_ethernet0-1-1make: *** [Makefile:30: zynq_fsbl_bsp/ps7_cortexa9_0/lib/libxil.a] Error 22-make: *** [Makefile:30: zynq_fsbl_bsp/ps7_cortexa9_0/lib/libxil.a] Error 2
+000-Building the BSP Library for domain  - standalone_ps7_cortexa9_0 on processor ps7_cortexa9_0
+000-make --no-print-directory seq_libs
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/axivdma_v6_10/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/axivdma_v6_10/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
+000-s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
+000-startfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none
+000--eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=h
+000-ard -nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_11/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_11/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-e
+000-abi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=har
+000-d -nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/ddrps_v1_2/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/ddrps_v1_2/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/devcfg_v3_7/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/devcfg_v3_7/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/dmaps_v2_8/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/dmaps_v2_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/emacps_v3_15/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/emacps_v3_15/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+000-" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+000-tartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/gpio_v4_8/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/gpio_v4_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+000-ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+000-tfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/lwip211_v1_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/lwip211_v1_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+000-" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+000-tartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/scugic_v4_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/scugic_v4_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/scutimer_v2_3/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/scutimer_v2_3/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
+000-s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
+000-startfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/scuwdt_v2_4/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/scuwdt_v2_4/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/sdps_v3_13/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/sdps_v3_13/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/standalone_v7_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/standalone_v7_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+000--as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+000-nostartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/uartps_v3_11/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/uartps_v3_11/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+000-" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+000-tartfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/usbps_v2_7/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/usbps_v2_7/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+000-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+000-rtfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/vtc_v8_4/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/vtc_v8_4/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+000-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+000-files -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make include in ps7_cortexa9_0/libsrc/xadcps_v2_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/xadcps_v2_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+000- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+000-artfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Running Make libs in ps7_cortexa9_0/libsrc/lwip211_v1_6/src"
+000-
+000-make -C ps7_cortexa9_0/libsrc/lwip211_v1_6/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+000-ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+000-tfiles -g -Wall -Wextra -fno-tree-loop-distribute-patterns"
+000-
+000-"Compiling lwip src and adapter files"
+000-
+000-arm-none-eabi-ar: ../../../lib/liblwip4.a: No such file or directory
+000/100mhz_ethernet0-1-1make[2]: *** [Makefile:34: liblwip4.a] Error 12-make[2]: *** [Makefile:34: liblwip4.a] Error 1
+000/100mhz_ethernet0-1-1make[1]: *** [Makefile:46: ps7_cortexa9_0/libsrc/lwip211_v1_6/src/make.libs] Error 22-make[1]: *** [Makefile:46: ps7_cortexa9_0/libsrc/lwip211_v1_6/src/make.libs] Error 2
+000/100mhz_ethernet0-1-1make: *** [Makefile:18: all] Error 22-make: *** [Makefile:18: all] Error 2
+000-Failed to build  the bsp sources for domain - standalone_ps7_cortexa9_0
+000-Failed to generate the platform.
+000-Reason: Failed to build the  zynq_fsbl application.
+000-    invoked from within
+000-"::tcf::eval -progress {apply {{msg} {puts $msg}}} {tcf_send_command tcfchan#0 xsdb eval s es {{platform active 100mhz_ethernet; platform generate }}}"
+000-    (procedure "::tcf::send_command" line 4)
+000-    invoked from within
+000-"tcf send_command $::xsdb::curchan xsdb eval s es [list "platform active $PLATFORM_NAME; platform generate $target"]"
+000-    invoked from within
+000-"if { $iswindows == 1 } {    
+000-
+000-    set XSDB_PORT [lindex $argv 0]
+000-    set PLATFORM_NAME [lindex $argv 1]
+000-    set arglen [llength $argv]
+000-    set lastind..."
+000-    (file "D:/Vitis/2021.2\scripts\vitis\util\buildplatform.tcl" line 11)
+00255-
+16:02:14 Build Finished (took 10s.444ms)
+
